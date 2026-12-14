@@ -3,6 +3,7 @@ export const navigation = [
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Education', href: '#education' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -21,12 +22,12 @@ export const skillGroups = [
   {
     title: 'API & Integrations',
     description: 'Connected product experiences',
-    skills: ['REST APIs', 'OpenAI API', 'Groq', 'Webhooks', 'Typebot'],
+    skills: ['RESTful API Design', 'OpenAI API', 'Groq', 'Webhooks', 'Typebot'],
   },
   {
     title: 'Systems & Tools',
     description: 'Reliable delivery in practice',
-    skills: ['WebSockets', 'Git', 'SQL Migrations', 'API Integration', 'Real-time Systems'],
+    skills: ['WebSockets', 'Git', 'SQL Migrations', 'Cloud Storage', 'Payment Integrations'],
   },
 ]
 
@@ -36,11 +37,10 @@ export const experience = [
     company: 'Freelance / Independent Projects',
     summary: 'Building and maintaining backend systems for real-world products.',
     highlights: [
-      'Developed backend systems with Node.js, Express.js, PHP, and Laravel.',
-      'Designed relational schemas with MySQL and Prisma ORM.',
-      'Integrated OpenAI and Groq APIs into application workflows.',
-      'Created RESTful APIs and real-time communication systems.',
-      'Built and maintained production applications.',
+      'Engineered server-side logic and RESTful APIs for live production applications.',
+      'Designed and optimized MySQL relational schemas with Prisma ORM for query performance and data integrity.',
+      'Integrated conversational AI workflows and real-time response streaming with OpenAI and Groq.',
+      'Built and deployed the HRM & Attendance System, Whats-For-Dinner, A.I.P.A., and ClearShine Cleaning.',
     ],
   },
   {
@@ -48,12 +48,30 @@ export const experience = [
     company: 'Opus Geek',
     summary: 'Contributed to production-ready backend services and integrations.',
     highlights: [
-      'Built RESTful APIs using Node.js, Express.js, and PHP.',
-      'Managed database schemas and SQL migrations.',
-      'Integrated third-party services, webhooks, and payment workflows.',
+      'Developed production-ready backend services for live client projects using Node.js, Express.js, and PHP.',
+      'Built RESTful APIs and managed MySQL database schemas and SQL migrations.',
+      'Integrated third-party services, webhooks, and payment pathways for smooth end-to-end operations.',
     ],
   },
 ]
+
+export const education = {
+  degree: 'Intermediate in Computer Science (ICS)',
+  coursework: [
+    'Computer Science',
+    'Mathematics',
+    'Physics',
+    'Computer Fundamentals',
+    'Programming',
+    'Database Concepts',
+  ],
+}
+
+export const additionalInfo = {
+  languages: ['English', 'Urdu', 'Pashto'],
+  certifications: ['Web & Backend Development Certification', 'Software Architecture'],
+  activities: ['API Integration', 'Workflow Automation', 'Open Source Contributions'],
+}
 
 export const projects = [
   {

@@ -7,6 +7,7 @@ import {
   BriefcaseBusiness,
   Database,
   GitBranch,
+  GraduationCap,
   Mail,
   MapPin,
   MessageSquareCode,
@@ -17,7 +18,7 @@ import {
   Sparkles,
   Workflow,
 } from 'lucide-react'
-import { experience, projects, services, skillGroups } from '../data/portfolio'
+import { additionalInfo, education, experience, projects, services, skillGroups } from '../data/portfolio'
 import CvAction from './CvAction'
 
 const serviceIcons = {
@@ -126,15 +127,16 @@ export function About() {
           </div>
           <div className="about-copy reveal">
             <p>
-              I&apos;m a Backend Developer with hands-on experience designing and developing
-              production-ready systems using Node.js, Express.js, PHP, and Laravel. I enjoy
-              turning product requirements into dependable server-side foundations.
+              I&apos;m a Backend Developer with hands-on experience designing and shipping
+              production systems using Node.js (Express) and PHP (Laravel). I&apos;ve delivered
+              live applications including an HRM &amp; Attendance Management System,
+              Whats-For-Dinner, A.I.P.A., and ClearShine Cleaning.
             </p>
             <p>
-              My work spans RESTful API design, relational database architecture, ORM
-              management, real-time features, and AI integrations. I value clear code,
-              thoughtful data models, and solutions that are practical to maintain as a
-              product grows.
+              My work spans MySQL database design, Prisma and Eloquent ORM management,
+              RESTful APIs, real-time systems, conversational AI, webhooks, and cloud storage.
+              I value clean, scalable server-side code and practical solutions that remain
+              maintainable as products grow.
             </p>
             <a className="inline-link" href="#experience">Explore my experience <ArrowRight size={15} /></a>
           </div>
@@ -221,6 +223,54 @@ export function Experience() {
   )
 }
 
+export function Education() {
+  return (
+    <section className="section education-section" id="education">
+      <div className="container">
+        <SectionHeading
+          eyebrow="Education & additional information"
+          title="Background and qualifications"
+          description="Academic foundations, languages, certifications, and areas of continued practice."
+          number="04"
+        />
+        <div className="credentials-layout">
+          <article className="education-card reveal">
+            <span className="education-icon"><GraduationCap size={21} aria-hidden="true" /></span>
+            <div>
+              <p className="eyebrow">Education</p>
+              <h3>{education.degree}</h3>
+              <p>Major coursework and study included:</p>
+              <ul className="tag-list">
+                {education.coursework.map((course) => <li key={course}>{course}</li>)}
+              </ul>
+            </div>
+          </article>
+          <div className="credentials-grid">
+            <article className="credential-card reveal">
+              <p className="eyebrow">Languages</p>
+              <ul className="credential-list">
+                {additionalInfo.languages.map((language) => <li key={language}>{language}</li>)}
+              </ul>
+            </article>
+            <article className="credential-card reveal">
+              <p className="eyebrow">Certifications</p>
+              <ul className="credential-list">
+                {additionalInfo.certifications.map((certification) => <li key={certification}>{certification}</li>)}
+              </ul>
+            </article>
+            <article className="credential-card credential-card-wide reveal">
+              <p className="eyebrow">Activities</p>
+              <ul className="credential-list credential-list-inline">
+                {additionalInfo.activities.map((activity) => <li key={activity}>{activity}</li>)}
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function Projects() {
   return (
     <section className="section projects-section" id="projects">
@@ -229,7 +279,7 @@ export function Projects() {
           eyebrow="Selected work"
           title="Projects with purpose"
           description="A selection of platforms and applications shaped by backend systems, integrations, and product needs."
-          number="04"
+          number="05"
         />
         <div className="projects-grid">
           {projects.map((project, index) => (
@@ -265,7 +315,7 @@ export function Services() {
           eyebrow="How I can help"
           title="What I do"
           description="Focused backend work that helps teams bring reliable digital experiences to life."
-          number="05"
+          number="06"
         />
         <div className="services-grid">
           {services.map((service, index) => {
@@ -302,7 +352,7 @@ export function Contact() {
   return (
     <section className="section contact-section" id="contact">
       <div className="container">
-        <SectionHeading eyebrow="Start a conversation" title="Let’s Build Something Great Together." number="06" />
+        <SectionHeading eyebrow="Start a conversation" title="Let’s Build Something Great Together." number="07" />
         <div className="contact-layout">
           <div className="contact-details reveal">
             <p className="contact-lead">Have a project in mind or need a dependable backend partner? I&apos;d be glad to hear what you&apos;re working on.</p>

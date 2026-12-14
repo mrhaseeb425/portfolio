@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
-import { About, Contact, Experience, Footer, Hero, Projects, Services, Skills } from './components/PortfolioSections'
+import { About, Contact, Education, Experience, Footer, Hero, Projects, Services, Skills } from './components/PortfolioSections'
 import './App.css'
 
 function App() {
@@ -51,6 +51,7 @@ function App() {
         <About />
         <Skills />
         <Experience />
+        <Education />
         <Projects />
         <Services />
         <Contact />

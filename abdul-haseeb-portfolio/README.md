@@ -18,7 +18,7 @@ npm run preview
 
 ## CV PDF
 
-No CV PDF was included in the project. Add the final PDF as `public/assets/Abdul-Haseeb-CV.pdf`. The Download CV buttons check for that exact file and only become active when it is available. See `public/assets/Abdul-Haseeb-CV-PLACEHOLDER.txt`.
+The final CV PDF is included as `public/assets/Abdul-Haseeb-CV.pdf`. The Download CV buttons link to this file and become active when it is available.
 
 ## Contact form and social profiles
 
