@@ -36,3 +36,5 @@ GitHub and LinkedIn profile URLs were not supplied, so the portfolio does not li
 6. Future pushes to the connected GitHub branch trigger Vercel deployments automatically.
 
 The site uses hash-based section navigation and does not require custom SPA routing configuration.
+
+The production site is indexed from `https://abdul-haseeb-portfolio-rouge.vercel.app/` using `index.html` metadata, `public/robots.txt`, `public/sitemap.xml`, and JSON-LD structured data.

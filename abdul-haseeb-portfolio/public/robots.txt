@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdul-haseeb-portfolio-rouge.vercel.app/sitemap.xml
