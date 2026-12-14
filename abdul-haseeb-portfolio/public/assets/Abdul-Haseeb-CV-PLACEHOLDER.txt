@@ -1,0 +1,9 @@
+CV placeholder
+
+No CV PDF was present in the project when the portfolio was created.
+
+Place the final, approved CV PDF in this folder with the exact filename:
+Abdul-Haseeb-CV.pdf
+
+The portfolio's Download CV buttons check for that file and will become active
+only when the PDF is available.
