@@ -67,8 +67,12 @@ export function Hero() {
           </div>
           <div className="hero-socials" aria-label="Social profiles">
             <span>Find me on</span>
-            <span className="social-unavailable">GitHub <small>profile link not provided</small></span>
-            <span className="social-unavailable">LinkedIn <small>profile link not provided</small></span>
+            <a className="hero-social-link" href="https://github.com/mrhaseeb425" target="_blank" rel="noreferrer">
+              GitHub <ArrowUpRight size={12} aria-hidden="true" />
+            </a>
+            <a className="hero-social-link" href="https://www.linkedin.com/in/abdul-haseeb-060416398/" target="_blank" rel="noreferrer">
+              LinkedIn <ArrowUpRight size={12} aria-hidden="true" />
+            </a>
           </div>
         </div>
 
@@ -361,9 +365,9 @@ export function Contact() {
               <span><small>Email me</small><strong>abdulhaseeb7564@gmail.com</strong></span>
               <ArrowUpRight size={16} className="contact-detail-arrow" />
             </a>
-            <a className="contact-detail" href="tel:+923462344318">
+            <a className="contact-detail" href="tel:+923349267564">
               <span className="contact-detail-icon"><Phone size={18} /></span>
-              <span><small>Call me</small><strong>+92 346 2344318</strong></span>
+              <span><small>Call me</small><strong>+92 334 9267564</strong></span>
               <ArrowUpRight size={16} className="contact-detail-arrow" />
             </a>
             <div className="contact-detail">
@@ -403,8 +407,8 @@ export function Footer() {
           <p>Backend Developer<br /><span>Karachi, Pakistan</span></p>
           <div className="footer-links">
             <a href="mailto:abdulhaseeb7564@gmail.com">Email <ArrowUpRight size={14} /></a>
-            <span className="footer-social-unavailable">GitHub <small>profile link not provided</small></span>
-            <span className="footer-social-unavailable">LinkedIn <small>profile link not provided</small></span>
+            <a href="https://github.com/mrhaseeb425" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} /></a>
+            <a href="https://www.linkedin.com/in/abdul-haseeb-060416398/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14} /></a>
           </div>
         </div>
         <div className="footer-bottom">
